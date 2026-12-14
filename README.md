@@ -2,38 +2,53 @@
 
 **Autonomía, confianza y coordinación para las familias.**
 
-ErHo es una plataforma en etapa de definición y validación. Su propósito es facilitar la coordinación familiar y el acompañamiento de personas mayores, respetando su autonomía y el control que ejercen sobre su información.
+ErHo es una plataforma en etapa de definición y validación cuyo propósito es facilitar la organización familiar y el acompañamiento de personas mayores, respetando su autonomía, dignidad y control sobre su información.
 
-Los mercados iniciales de investigación son **Argentina y España**.
+**Mercados iniciales de investigación:** Argentina y España.
 
 ## Principios del producto
 
 - **Autonomía:** la persona acompañada conserva el control de sus decisiones.
-- **Consentimiento:** el parentesco no concede acceso automático a información ni facultades para actuar.
-- **Privacidad por diseño:** recopilar solo los datos necesarios y limitar su uso.
-- **Permisos claros:** las autorizaciones deben ser específicas, comprensibles, revisables y revocables.
-- **Accesibilidad:** experiencia sencilla, inclusiva y fácil de utilizar.
-- **Utilidad demostrable:** priorizar problemas reales antes de ampliar funcionalidades.
+- **Consentimiento:** el parentesco no concede acceso automático.
+- **Privacidad por diseño:** recopilar solo los datos necesarios.
+- **Permisos claros:** autorizaciones específicas, comprensibles, revisables y revocables.
+- **Accesibilidad:** experiencia sencilla e inclusiva.
+- **Seguridad:** mínimo privilegio y autorización en servidor.
+- **Evidencia:** distinguir hipótesis, decisiones y funciones realmente implementadas.
 
 ## Alcance en evaluación
 
-Se investigarán necesidades relacionadas con la coordinación de tareas, la distribución de responsabilidades, la información compartida y la gestión de permisos.
+Se investigan necesidades de coordinación de tareas, distribución de responsabilidades, información compartida y gestión de permisos. Son hipótesis de producto; no constituyen funcionalidades implementadas ni un alcance de MVP aprobado.
 
-Estas áreas son hipótesis de producto; no representan funcionalidades ya implementadas ni un compromiso de alcance del MVP.
+ErHo no pretende reemplazar servicios médicos, sociales ni de emergencia, ni realizar vigilancia encubierta o conceder acceso por parentesco.
 
-## Validación
+## Estado del proyecto
 
-El proyecto contempla una investigación exploratoria diferenciada para Argentina y España. Los resultados, requisitos legales, modelo comercial y prioridades funcionales deberán validarse antes de iniciar el desarrollo del MVP.
-
-## Estado
-
-**Etapa:** definición del producto e investigación de mercado.  
-**Arquitectura técnica:** pendiente.  
-**MVP:** pendiente de validación.
+| Área | Estado |
+|---|---|
+| Identidad y visión | Definición |
+| Investigación Argentina–España | Planificada; trabajo de campo pendiente |
+| Modelo comercial | Hipótesis por validar |
+| Permisos y privacidad | Requisitos preliminares |
+| MVP | Pendiente de validación |
+| Arquitectura y stack | Pendientes |
+| Implementación de producto | No iniciada / no acreditada en este repositorio |
 
 ## Documentación
 
-La documentación del proyecto se ampliará progresivamente con la visión, el plan de validación, las decisiones de producto, los criterios de privacidad y la hoja de ruta.
+- [Visión y alcance](docs/vision-y-alcance.md)
+- [Criterios de arquitectura y calidad](docs/arquitectura-y-calidad.md)
+- [Hoja de ruta](docs/hoja-de-ruta.md)
+- [Registro de decisiones](docs/decisiones/README.md)
+- [Plan de validación](research/plan-validacion.md)
+- [Permisos y privacidad](product/permisos-y-privacidad.md)
+- [Modelo comercial en evaluación](product/modelo-comercial.md)
+- [Guía de contribución](CONTRIBUTING.md)
+- [Seguridad](SECURITY.md)
+
+## Forma de trabajo
+
+El repositorio es la fuente de verdad del proyecto. Las decisiones deben quedar registradas; las hipótesis no se presentan como hechos; los cambios de código deben incluir pruebas pertinentes y documentación actualizada.
 
 ## Licencia
 
