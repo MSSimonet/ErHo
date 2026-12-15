@@ -10,7 +10,7 @@ Este guion busca escuchar directamente a la persona. No es una evaluación de au
 
 **Principio central:** la persona participa por decisión propia y responde por sí misma. La edad, el parentesco o la opinión de un familiar no sustituyen su decisión.
 
-**Duración orientativa:** 25–40 minutos, adaptable a la comodidad de la persona. Se puede hacer más breve, pausar o terminar en cualquier momento.
+**Duración orientativa:** 25–40 minutos, adaptable a la comodidad de la persona. Es una estimación, no una cuota; se puede hacer más breve, pausar o terminar en cualquier momento.
 
 ---
 
@@ -19,15 +19,15 @@ Este guion busca escuchar directamente a la persona. No es una evaluación de au
 Antes de comenzar:
 
 - Confirmar que la Etapa 0 está aprobada para el país y modalidad de entrevista.
-- Entregar la información al participante en formato legible y lenguaje claro; ofrecer leerla en voz alta si la persona lo prefiere.
-- Dar tiempo para pensar y preguntar. No apurar ni completar sus frases.
+- Entregar la información al participante en formato legible y lenguaje claro; ofrecer letra ampliada, lectura en voz alta u otro formato accesible que la persona solicite y que haya sido aprobado.
+- Dar tiempo suficiente para pensar y preguntar. No apurar ni completar sus frases; permitir pausas y descansos.
 - Asegurar que la persona pueda hablar sin familiares presentes, salvo que ella elija libremente otra modalidad.
 - Si un familiar intenta responder, explicar con amabilidad que interesa escuchar la opinión de la persona entrevistada.
 - Registrar consentimiento de participación y, si corresponde, autorización de grabación por separado.
 - Asignar código AR-Pxx o ES-Pxx. No registrar nombres, documentos, domicilios, teléfonos ni datos de salud.
 - No evaluar ni poner a prueba memoria, comprensión, capacidad o estado de salud.
 
-Si hay presión, temor, incomodidad o dudas sobre la libertad de decisión, pausar o cancelar. No buscar que un familiar autorice en lugar de la persona.
+Si hay presión, temor, incomodidad o dudas sobre la libertad de decisión, pausar o cancelar. Si un familiar influye, responde reiteradamente o impide hablar libremente, ofrecer conversar en privado solo si la persona lo desea y es seguro; si no se puede garantizar una decisión libre, no continuar. No buscar que un familiar autorice en lugar de la persona.
 
 ## 2. Apertura — leer despacio y comprobar comprensión
 
@@ -37,7 +37,7 @@ Participar es una decisión tuya. Podés decir que no, no responder alguna pregu
 
 No necesitamos tu nombre completo, documentos ni información médica. Antes de empezar, te voy a explicar qué información se anotará, para qué se usará y cómo podés hacer preguntas o pedir que se retire, según las condiciones que te entregamos.”
 
-Preguntar con naturalidad: “¿Querés que te explique algo otra vez?” y “¿Te parece bien participar?”. No interpretar un silencio, asentimiento ambiguo o respuesta de un familiar como aceptación.
+Preguntar con naturalidad: “¿Querés que te explique algo otra vez?” y “¿Te parece bien participar?”. Para comprobar que la información se entendió sin hacer un examen, invitar: “Con tus palabras, ¿me contás qué podés hacer si no querés seguir?”. Aclarar cualquier duda y dar tiempo. No interpretar un silencio, asentimiento ambiguo o respuesta de un familiar como aceptación.
 
 ## 3. Bloque A — vida cotidiana y decisiones
 
@@ -52,7 +52,7 @@ No asumir que necesita ayuda, que está sola o que desea compartir información.
 
 ## 4. Bloque B — último episodio de ayuda
 
-7. Pensá en la última vez que alguien te ayudó con algo. ¿Querés contarme qué pasó?
+7. ¿Querés contarme una situación reciente en la que organizaste algo importante para vos, con ayuda de alguien o por tu cuenta?
 8. ¿Qué necesitabas o qué había que hacer?
 9. ¿Quién participó?
 10. ¿Cómo se decidió que esa persona te ayudara?
@@ -61,7 +61,7 @@ No asumir que necesita ayuda, que está sola o que desea compartir información.
 13. ¿Qué te resultó cómodo?
 14. ¿Hubo algo que no te gustó o que hubieras preferido hacer de otra manera?
 
-Si la persona no recuerda o no desea contar un episodio, no insistir. Se puede preguntar por una situación cotidiana que sí quiera compartir.
+Si la persona no recuerda o no desea contar un episodio, no insistir. Se puede preguntar por una situación cotidiana que sí quiera compartir, incluso una que haya resuelto por su cuenta.
 
 ## 5. Bloque C — elección, rechazo y cambios de opinión
 
@@ -84,7 +84,7 @@ No presentar el rechazo como un problema ni sugerir que la persona debería acep
 26. ¿Te gustaría poder cambiar esa decisión más adelante? ¿Cómo?
 27. ¿Alguna vez sentiste que se compartió información tuya sin que lo quisieras? Podés no responder.
 
-No solicitar diagnósticos, tratamientos, historias clínicas, claves, documentos ni detalles íntimos. No pedir nombres de familiares ni de terceros.
+No solicitar diagnósticos, tratamientos, historias clínicas, claves, documentos ni detalles íntimos. No pedir nombres de familiares ni de terceros. Si aparecen espontáneamente datos sensibles no previstos, no profundizar ni registrarlos; si quedaron grabados, aplicar el procedimiento aprobado de revisión y eliminación.
 
 ## 7. Bloque E — herramientas y experiencias
 
@@ -111,7 +111,7 @@ No presuponer que la persona utiliza o rechaza tecnología.
 39. ¿Qué te haría decir que no a una herramienta de este tipo?
 40. ¿Preferirías seguir organizándote como lo hacés hoy? ¿Por qué?
 
-Aceptar cualquier respuesta. No intentar convencer ni pedir que pruebe una solución.
+Aceptar cualquier respuesta. No intentar convencer ni pedir que pruebe una solución. Este bloque solo se realiza si la Etapa 0 está aprobada y el responsable de investigación habilitó expresamente la fase de concepto.
 
 ## 9. Cierre
 
