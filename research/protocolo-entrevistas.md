@@ -1,7 +1,7 @@
 # Protocolo de entrevistas — ErHo
 
 ## Estado
-Instrumento de investigación exploratoria en preparación. No acredita entrevistas realizadas ni resultados de campo.
+Instrumento de investigación exploratoria en preparación. No acredita entrevistas realizadas ni resultados de campo. Su uso está condicionado a la aprobación de la Etapa 0 del [protocolo integral](protocolo-validacion-integral.md) y a la autorización escrita independiente para Argentina o España, según corresponda.
 
 ## Objetivo
 Comprender cómo se organizan actualmente las personas mayores y sus familias, qué situaciones concretas generan dificultades, qué soluciones utilizan y qué límites de autonomía y privacidad consideran necesarios.
@@ -9,7 +9,14 @@ Comprender cómo se organizan actualmente las personas mayores y sus familias, q
 No se debe presentar ErHo al inicio de la entrevista. Primero se investigan experiencias reales.
 
 ## Diseño preliminar
-Se propone una muestra cualitativa inicial de 40 entrevistas: 20 en Argentina y 20 en España. La distribución prevista es 15 familiares y 5 personas mayores por país. Es una propuesta exploratoria no probabilística, no representativa. Los perfiles, edades y criterios de selección deberán ajustarse para incluir experiencias diversas y casos que contradigan las hipótesis.
+La muestra principal propuesta es de 40 entrevistas cualitativas, intencionales y no probabilísticas: 20 en Argentina y 20 en España. Por país, la distribución objetivo es 15 familiares y 5 personas mayores. No es representativa y no permite estimar prevalencia ni porcentajes poblacionales. Los perfiles y criterios de selección deberán ajustarse para incluir experiencias diversas y casos que contradigan las hipótesis.
+
+### Piloto separado
+Antes de la muestra principal se propone un piloto metodológico de cuatro entrevistas en Argentina: dos familiares y dos personas mayores. El piloto evalúa comprensión, neutralidad, duración, comodidad, calidad de episodios y funcionamiento del registro. No valida el mercado y **no se suma automáticamente a las 40 entrevistas principales**.
+
+Después del piloto se registrarán las incidencias, los cambios del guion y una decisión explícita sobre si alguna entrevista puede incorporarse al análisis principal. Si los cambios del instrumento son sustanciales, las entrevistas afectadas no se mezclarán sin justificación y podrá ser necesario repetirlas. Hasta esa decisión, no presentar el total como 40 o 44 entrevistas cerradas.
+
+El piloto, al igual que cualquier reclutamiento, solo puede comenzar después de que se cumplan las puertas de la Etapa 0 y exista autorización escrita para Argentina.
 
 ## Reclutamiento
 Buscar variedad de situaciones y no limitarse al círculo cercano del equipo. Incluir:
@@ -21,7 +28,7 @@ Buscar variedad de situaciones y no limitarse al círculo cercano del equipo. In
 - familiares que viven cerca y lejos;
 - personas con baja afinidad tecnológica.
 
-No reclutar ni excluir por diagnósticos médicos. Evitar presión familiar o dependencia de la relación con quien entrevista.
+No reclutar ni excluir por diagnósticos médicos. Evitar presión familiar o dependencia de la relación con quien entrevista. Registrar el canal de reclutamiento y relaciones previas relevantes sin incorporar identificadores innecesarios a las notas analíticas.
 
 ## Reglas de entrevista
 - Entrevistas individuales, sin familiares presentes salvo elección libre del participante.
@@ -29,9 +36,11 @@ No reclutar ni excluir por diagnósticos médicos. Evitar presión familiar o de
 - Comenzar por rutinas y experiencias recientes.
 - Solicitar el último episodio concreto, frecuencia, impacto y resolución.
 - No sugerir funciones ni describir la solución antes de comprender la experiencia.
-- Permitir no responder y finalizar en cualquier momento.
+- Permitir no responder, pausar y finalizar en cualquier momento.
 - No discutir ni corregir las opiniones del participante.
+- No pedir nombres de terceros, datos médicos ni detalles identificatorios.
 - Registrar literalmente solo fragmentos necesarios y autorizados.
+- La grabación está desactivada por defecto; si se propone, requiere autorización independiente y un flujo previamente aprobado.
 
 ## Guion para familiares
 1. ¿A quién acompañás o ayudás y en qué actividades concretas?
@@ -73,11 +82,13 @@ No reclutar ni excluir por diagnósticos médicos. Evitar presión familiar o de
 - ¿Qué costo o consecuencia tuvo?
 - ¿Qué parte funcionó bien?
 
-## Piloto
-Realizar primero cuatro entrevistas en Argentina: dos familiares y dos personas mayores. El piloto evalúa comprensión, neutralidad, duración, comodidad y calidad de episodios obtenidos. No se utiliza para validar el mercado. Registrar incidencias y versionar el guion antes de continuar.
+## Registro y análisis
+Usar códigos seudónimos como AR-F01, AR-P01, ES-F01 y ES-P01, diferenciando cohorte piloto y principal. Mantener cualquier llave de identidad separada y con acceso restringido. No incluir nombres, documentos, teléfonos, direcciones ni información de salud en las notas analíticas.
 
-## Registro
-Usar códigos como AR-F01, AR-P01, ES-F01 y ES-P01. Mantener cualquier llave de identidad separada y con acceso restringido. No incluir nombres, documentos, teléfonos, direcciones ni información de salud en las notas analíticas.
+Aplicar [el protocolo de análisis](analisis-entrevistas.md), la [matriz H1–H9](matriz-hipotesis.md) y el [registro operativo](registro-operativo.md). Analizar cada país por separado. Las frecuencias describen únicamente la muestra entrevistada y no son estimaciones poblacionales.
 
 ## Cierre
 Agradecer la participación sin prometer beneficios. No presentar una solución ni pedir compromiso comercial antes de finalizar la investigación exploratoria.
+
+## Condición de bloqueo
+No iniciar invitaciones, reclutamiento, piloto ni entrevistas hasta completar la información al participante, responsable, base jurídica, proveedores, conservación, derechos, seguridad y revisión local exigidos por [consentimiento y tratamiento de datos](consentimiento-y-datos.md), la [matriz de cumplimiento](matriz-cumplimiento-argentina-espana.md) y DEC-0006. La aprobación debe quedar documentada por país y modalidad. Este protocolo no sustituye esa autorización.
