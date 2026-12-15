@@ -1,78 +1,72 @@
 # Alternativas competitivas y oportunidad inicial — ErHo
 
-**Fecha de revisión:** 15-12-2026  
-**Estado:** exploración documental de fuentes públicas. No equivale a prueba de producto, auditoría de funcionalidades ni investigación con usuarios. Las funciones y precios pueden cambiar; verificar antes de cualquier decisión comercial.
+**Fecha:** 15-12-2026  
+**Estado:** exploración de fuentes públicas. No es auditoría funcional, prueba de seguridad ni investigación con usuarios. Funciones y precios pueden cambiar.
 
-## 1. Pregunta
+## 1. Conclusión ejecutiva
 
-¿Tiene sentido competir como otra agenda compartida de cuidados familiares, o existe una oportunidad más específica alrededor de la autonomía de la persona mayor y el control de la información?
+La coordinación familiar de cuidados ya tiene competidores directos en Argentina y España. Una agenda, tareas, medicación, chat o ficha compartida no constituyen por sí solos una diferenciación defendible.
 
-## 2. Alternativas identificadas
+La hipótesis de ErHo debe ser más precisa: comprobar si existe una necesidad no resuelta en la que **la propia persona mayor pueda comprender, decidir, revisar y modificar de forma sencilla qué información comparte, con quién y para qué**, sin depender exclusivamente de un familiar administrador.
 
-| Producto | Evidencia pública consultada | Implicación para ErHo |
+Esto es una pregunta de investigación, no una ventaja competitiva demostrada.
+
+## 2. Alternativas observadas
+
+| Producto | Lo que declara públicamente | Implicación |
 |---|---|---|
-| [Orbi](https://orbi.care/) | Se presenta para Argentina y otros mercados. Agenda, tareas, chat, notas de voz, medicación, documentos, pagos de cuidadores y permisos por rol. Publica nivel gratuito y plan Familia a US$10/mes. | Competidor directo especialmente relevante en Argentina. La agenda y el círculo familiar no son diferenciadores suficientes. |
-| [Anida](https://anidaapp.com/) | Calendario compartido, medicación, muro familiar, tareas y coordinación con cuidadoras. Publica planes gratis y Familia desde 5,99 €/mes (la página muestra promoción). | Competidor directo en España. Compite en coordinación y organización familiar. |
-| [KUIDA](https://play.google.com/store/apps/details?id=com.kuida.cuidados) | Agenda familiar, tareas asignadas, disponibilidad y recordatorios. La ficha pública indica que es gratuita y disponible en español y otros idiomas. | La coordinación básica ya tiene alternativas gratuitas. |
-| [AmparaT](https://www.amparat.com/) | Coordinación entre familiares y cuidadores, medicación, constantes, calendario y notas; planes por familia desde 9,95 €/mes. | El modelo de suscripción familiar ya existe. |
-| [KinCarer](https://play.google.com/store/apps/details?id=com.kincarer.app) | Agenda de tareas, visitas y citas, registro de llegadas, chat y rutinas. | Refuerza que agenda y coordinación no son una propuesta diferenciada. |
-| [Famivana](https://famivana.com/es/) | Registros locales, opción de círculo familiar, tareas y sincronización; comunica un enfoque de privacidad y procesamiento local de IA. | La privacidad declarada tampoco basta como diferenciador; hay que demostrar control efectivo, arquitectura y experiencia. |
+| [Orbi](https://orbi.care/) | Producto con foco en Argentina; círculo familiar, agenda, medicación, notas de voz, documentos, pagos de cuidadores y permisos por rol en residencias. Publica plan gratis y plan Familia de US$10/mes para Argentina. | Competidor directo relevante. La coordinación básica ya está cubierta. La descripción de permisos por rol se refiere expresamente a residencias; no prueba el control autónomo de la persona mayor. |
+| [Anida](https://anidaapp.com/) | Calendario, medicación, tareas, muro familiar, escáner con IA y coordinación con cuidadoras. Declara que la familia decide qué ve la cuidadora. Publica plan gratuito y planes pagos en España. | Competidor directo. Los permisos existentes deben compararse en una prueba real; la web no demuestra que la persona mayor administre sus propios permisos. |
+| [AmparaT](https://www.amparat.com/) | Coordinación familiar y de cuidadores, medicación, constantes, calendario médico, notas y una vista sencilla para la persona mayor. Publica planes familiares de €9,95 y €14,95 al mes. | Competidor directo. La existencia de una vista para la persona mayor impide asumir que los demás productos solo atienden a familiares. Hay que probar quién controla realmente los datos y permisos. |
+| [Famivana](https://famivana.com/es/) | Círculo familiar, permisos por persona y niveles de acceso; su política describe permisos para ver/exportar documentos y registros de seguridad de concesiones de acceso. La app está orientada al cuidador familiar. | Competidor importante para cualquier argumento basado en privacidad o permisos. No podemos decir que ErHo inventa los permisos granulares. Queda por comprobar si la persona cuidada controla directamente sus autorizaciones y cómo se gestiona su voluntad. |
 
-Fuentes consultadas: páginas y fichas públicas enlazadas en cada nombre. La descripción anterior resume lo que los propios productos publican; no verifica independientemente la calidad, seguridad, adopción, ingresos ni satisfacción de sus usuarios.
+Fuentes: páginas oficiales y política pública enlazadas en cada nombre. Los importes son los publicados en las páginas consultadas, no una comparación de precio final, impuestos o disponibilidad efectiva en cada tienda. No se verificó cada flujo dentro de las aplicaciones.
 
-## 3. Conclusión competitiva provisional
+## 3. Qué sabemos y qué no
 
-La categoría de coordinación familiar de cuidados está poblada. No conviene construir una agenda, lista de tareas, chat, recordatorios o ficha de medicación como propuesta principal: esas funciones ya aparecen en varios competidores y algunas se ofrecen gratis.
+### Respaldado por las fuentes consultadas
+- Hay productos que ya agrupan tareas, calendario y datos del cuidado.
+- Algunos ofrecen planes gratuitos.
+- Hay competidores que declaran roles, permisos, vistas específicas o controles de acceso.
+- En consecuencia, no conviene definir ErHo como «otra agenda familiar» ni presentar privacidad/permisos genéricos como diferenciación exclusiva.
 
-Tampoco podemos afirmar que ninguno de estos competidores resuelva bien la autonomía de la persona mayor. Sus páginas describen permisos o roles en algunos casos, pero no bastan para comparar:
-- quién puede crear, modificar y revocar permisos;
-- si la persona mayor tiene una experiencia propia accesible y usable;
-- qué sucede cuando rechaza compartir información;
-- si cada dato y acción tiene permisos diferenciados;
-- cómo se evita que un administrador familiar suplante la voluntad de la persona;
-- qué pasa si la persona no usa smartphone o necesita apoyo para comprender la interfaz.
+### No demostrado
+- Qué tan fácil es usar los controles de cada competidor.
+- Si la persona mayor puede otorgar, limitar y revocar directamente cada permiso.
+- Qué sucede cuando la persona mayor rechaza compartir información.
+- Si las interfaces son accesibles para diferentes capacidades y niveles de alfabetización digital.
+- Si las familias aceptarían límites decididos por la persona mayor.
+- Si existe un problema suficientemente frecuente, doloroso y monetizable en Argentina o España.
+- Cuál es el comprador, pagador y unidad de cobro viable.
 
-Esas preguntas requieren pruebas directas de producto y entrevistas; no deben resolverse por inferencia a partir del marketing.
+## 4. Hipótesis prioritaria de investigación
 
-## 4. Hipótesis comercial central a contrastar
+**Segmento candidato:** familias que coordinan ayuda para una persona mayor que conserva voluntad y capacidad de decidir, donde participan varios familiares y la persona quiere mantener control sobre su información y participación.
 
-**Segmento inicial candidato:** familias adultas que coordinan ayuda para una persona mayor que conserva capacidad y voluntad de decidir sobre su vida, especialmente cuando participan varios familiares y existe tensión entre la necesidad de coordinar y el deseo de la persona de mantener privacidad y control.
+**Problema candidato:** la familia necesita coordinarse, pero los acuerdos informales sobre qué se comparte, quién accede y quién puede actuar son confusos, difíciles de mantener o no reflejan las preferencias de la persona mayor.
 
-**Problema candidato:** las herramientas habituales permiten compartir información, pero la familia no siempre tiene una forma sencilla, comprensible y verificable de acordar qué puede ver o hacer cada integrante, con autorización de la persona mayor y posibilidad real de revisar o retirar esos permisos.
+**Propuesta candidata:** coordinación familiar subordinada a decisiones de acceso comprensibles, explícitas, revisables y revocables por la persona mayor, con apoyos accesibles cuando los necesite.
 
-**Propuesta candidata:** un espacio familiar de coordinación donde la persona mayor pueda decidir, con una interfaz accesible, qué información comparte, con quién y para qué; los familiares coordinan únicamente dentro de esos límites.
+**Modelo de compra:** desconocido. Identificar por separado persona usuaria, beneficiaria, impulsora, compradora y pagadora. No asumir que son la misma.
 
-**Posible pagador:** un familiar organizador o el conjunto familiar. Esto no está demostrado y no se debe asumir que la persona mayor, el familiar que más cuida y quien paga son la misma persona.
+## 5. Pruebas que pueden confirmar o refutar la hipótesis
 
-## 5. Qué tendría que demostrar ErHo
+1. Recoger episodios concretos en los que hubo desacuerdo, confusión o pérdida de control sobre información o decisiones.
+2. Preguntar a la persona mayor —directamente y sin que un familiar responda por ella— qué comparte, con quién, qué no comparte y cómo cambiaría de opinión.
+3. Probar, cuando la investigación esté autorizada, los flujos reales de permisos de los competidores.
+4. Comprobar si la persona mayor puede ejecutar esas decisiones con comprensión y autonomía.
+5. Comprobar si familiares aceptan y respetan esos límites.
+6. Comparar la carga de usar una solución específica con WhatsApp, llamadas y acuerdos informales.
+7. Identificar señales de adopción y pago mediante comportamientos, no solo declaraciones.
 
-1. Que el problema de permisos y control ocurre en episodios reales y no es una preocupación abstracta del equipo.
-2. Que las soluciones actuales no lo resuelven suficientemente.
-3. Que las personas mayores entienden, desean y pueden utilizar el mecanismo de decisión propuesto, o pueden recibir apoyos sin perder el control.
-4. Que los familiares aceptan límites explícitos incluso cuando desean más información.
-5. Que la solución es significativamente más sencilla que acordar lo mismo por conversación y usar herramientas existentes.
-6. Que existe un comportamiento de adopción y una señal económica verificable.
-7. Que la propuesta puede operar de forma legal, segura y viable en Argentina y España.
+## 6. Condiciones de descarte
 
-## 6. Criterios para descartar la hipótesis
+Reformular o abandonar esta dirección si no aparecen episodios relevantes; las alternativas actuales resuelven suficientemente la necesidad; las personas mayores no desean o no pueden usar el mecanismo propuesto aun con apoyos razonables; los familiares no aceptan los límites; la solución agrega más carga que valor; o no aparece un comprador/pagador plausible.
 
-Reformular o abandonar esta dirección si:
-- las familias no identifican episodios relevantes de conflicto o incertidumbre sobre permisos;
-- las herramientas actuales y los acuerdos familiares resuelven suficientemente el problema;
-- las personas mayores no desean esa herramienta o no consideran útil gestionar permisos mediante ella;
-- la interfaz o el modelo de permisos agregan más carga que valor;
-- los familiares no aceptan los límites de acceso;
-- no aparece un comprador/pagador plausible;
-- los requisitos legales y operativos hacen inviable el modelo previsto.
+## 7. Decisión actual
 
-## 7. Próxima investigación
+**Hipótesis prioritaria, no posicionamiento aprobado.** No autoriza funcionalidades, arquitectura, desarrollo, precios ni lanzamiento. La investigación con personas continúa bloqueada hasta superar las condiciones de DEC-0006 en cada país.
 
-No lanzar entrevistas ni reclutamiento hasta levantar DEC-0006. Mientras tanto, la investigación de escritorio puede:
-- revisar demostraciones y flujos reales de los competidores;
-- comparar sus controles de permisos y experiencia de la persona mayor;
-- recopilar precios y límites por país;
-- preparar una matriz de preguntas para entrevistas, sin dar por probada la hipótesis.
+## 8. Siguiente paso
 
-## 8. Decisión actual
-
-**No aprobada como posicionamiento definitivo.** Se adopta únicamente como hipótesis prioritaria de investigación. No autoriza funcionalidades, arquitectura, desarrollo, precio ni lanzamiento.
+Mantener el foco en investigación de escritorio de los flujos de permisos y control de los cuatro competidores anteriores. No ampliar indefinidamente el listado de apps. Después, cuando el trabajo de campo esté autorizado, contrastar esta hipótesis con episodios reales y voces directas de personas mayores.
