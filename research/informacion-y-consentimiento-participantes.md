@@ -20,7 +20,7 @@ Te invitamos a participar en una entrevista de investigación sobre cómo las pe
 
 Queremos conocer experiencias reales, tanto las que funcionan bien como las que presentan dificultades. No buscamos respuestas correctas y no estamos evaluando tu salud, memoria, autonomía ni relación familiar.
 
-La participación es voluntaria. Podés no participar, no responder alguna pregunta, pedir una pausa o terminar la entrevista sin dar explicaciones.
+La participación es voluntaria. Podés no participar, no responder alguna pregunta, pedir una pausa o terminar la entrevista sin dar explicaciones. La decisión de participar y la base jurídica que habilita el tratamiento de datos personales son cuestiones relacionadas, pero distintas; el responsable debe documentar ambas conforme a la normativa aplicable.
 
 ## 2. Quién organiza la investigación
 
@@ -79,7 +79,9 @@ Los plazos deben definirse antes de comenzar y aplicarse de forma verificable. N
 
 ## 8. Participación voluntaria y retiro
 
-Podés negarte a participar, omitir preguntas, pedir una pausa o terminar la entrevista sin consecuencias.
+Podés negarte a participar, omitir preguntas, pedir una pausa o terminar la entrevista sin consecuencias. Antes de iniciar, el responsable debe completar y explicar el procedimiento operativo de retiro: canal de solicitud, forma de verificar el código de participante sin recopilar datos excesivos, responsable de atenderla, plazo de respuesta y acciones sobre notas, audios, transcripciones y llave de identidad.
+
+**Fecha límite o evento a partir del cual ya no será posible localizar y retirar datos seudonimizados:** [COMPLETAR Y JUSTIFICAR]. No fijar una fecha arbitraria. Si los datos se anonimizaron irreversiblemente o se integraron en resultados agregados no atribuibles, explicar por qué ya no es posible identificarlos. Antes de ese punto, ejecutar las acciones de retiro que correspondan según la base jurídica y normativa aplicable.
 
 **Canal para comunicar el retiro o ejercer derechos:** [COMPLETAR]  
 **Procedimiento y plazo de respuesta:** [COMPLETAR]
@@ -135,6 +137,8 @@ Si falta algún punto, no obtener el consentimiento ni comenzar la entrevista.
 
 ## 13. Consentimiento para participar
 
+La constancia de aceptación voluntaria no sustituye la obligación del responsable de documentar la base jurídica del tratamiento de datos personales. La base jurídica, la información y los mecanismos de ejercicio de derechos deben quedar definidos y revisados para cada país antes del reclutamiento.
+
 Código de participante: [COMPLETAR]  
 País: [Argentina / España]  
 Perfil: [Familiar / Persona mayor]  
@@ -158,6 +162,8 @@ Persona que registra la decisión: [COMPLETAR]
 No marcar una casilla por la persona. No inferir aceptación por silencio, parentesco, asistencia o respuesta de un tercero.
 
 ## 14. Autorización independiente para grabación
+
+La negativa a grabar no debe impedir participar si el procedimiento aprobado permite tomar notas. Si la grabación es necesaria para participar, debe justificarse, informarse y revisarse antes; no asumir que es necesaria.
 
 La grabación es opcional. Esta decisión no modifica la decisión de participar.
 
@@ -238,7 +244,7 @@ Fuentes oficiales de referencia:
 | Conservación y eliminación definidas | Pendiente | Pendiente |
 | Información al participante aprobada | Pendiente | Pendiente |
 | Consentimiento y grabación separados | Pendiente | Pendiente |
-| Procedimiento de retiro y derechos operativo | Pendiente | Pendiente |
+| Procedimiento de retiro y derechos operativo, con plazos y punto de no retorno | Pendiente | Pendiente |
 | Revisión profesional local documentada | Pendiente | Pendiente |
 | Autorización para iniciar reclutamiento | NO | NO |
 
