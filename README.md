@@ -24,7 +24,8 @@ ErHo está en fase de definición y validación. No hay un MVP funcional ni evid
 2. [Hoja de ruta](docs/hoja-de-ruta.md) — etapas, resultados y bloqueos.
 3. [Investigación](research/investigacion.md) — documento maestro: método, hipótesis, guiones y análisis.
 4. [Privacidad y consentimiento](research/privacidad-y-consentimiento.md) — documento maestro: salvaguardas, cumplimiento y material para participantes.
-5. [Registro de decisiones](docs/decisiones/README.md) — decisiones aceptadas y sus límites.
+5. [Alternativas competitivas](research/alternativas-competitivas.md) — revisión inicial de competidores e hipótesis de diferenciación aún no validada.
+6. [Registro de decisiones](docs/decisiones/README.md) — decisiones aceptadas y sus límites.
 
 ## Regla de trabajo
 
