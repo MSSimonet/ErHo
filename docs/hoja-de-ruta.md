@@ -15,6 +15,10 @@ La hoja de ruta expresa resultados y dependencias, no fechas ficticias. Cada eta
 
 ## 1. Definir la hipótesis comercial
 
+Documento de contraste: [Alternativas competitivas e hipótesis prioritaria](../research/alternativas-competitivas.md).
+
+La hipótesis prioritaria a refutar es si la persona mayor necesita y puede controlar directamente, de forma comprensible y revocable, qué información comparte y con quién. No se considera diferenciación demostrada: competidores ya ofrecen coordinación, roles y algunos controles de acceso.
+
 Resolver, sin asumir que familiares y personas mayores tienen intereses coincidentes:
 
 - situación concreta que ErHo resolvería mejor que WhatsApp, llamadas y organización informal;
