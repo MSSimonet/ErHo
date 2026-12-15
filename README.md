@@ -27,30 +27,36 @@ ErHo no pretende reemplazar servicios médicos, sociales ni de emergencia, ni re
 | Área | Estado |
 |---|---|
 | Identidad y visión | Definición |
-| Investigación Argentina–España | Planificada; trabajo de campo pendiente |
+| Investigación Argentina–España | Protocolo documentado; trabajo de campo condicionado |
 | Modelo comercial | Hipótesis por validar |
-| Permisos y privacidad | Requisitos preliminares |
+| Permisos y privacidad | Requisitos preliminares; revisión local pendiente |
 | MVP | Pendiente de validación |
 | Arquitectura y stack | Pendientes |
 | Implementación de producto | No iniciada / no acreditada en este repositorio |
 
 ## Documentación
 
+### Producto y gobierno
 - [Visión y alcance](docs/vision-y-alcance.md)
 - [Criterios de arquitectura y calidad](docs/arquitectura-y-calidad.md)
 - [Hoja de ruta](docs/hoja-de-ruta.md)
 - [Registro de decisiones](docs/decisiones/README.md)
-- [Plan de validación](research/plan-validacion.md)
-- [Protocolo de entrevistas](research/protocolo-entrevistas.md)
-- [Análisis de entrevistas](research/analisis-entrevistas.md)
-- [Consentimiento y tratamiento de datos](research/consentimiento-y-datos.md)
-- [Matriz de hipótesis y falsación](research/matriz-hipotesis.md)
-- [Registro operativo de investigación](research/registro-operativo.md)
-- [Protocolo MiroFish](research/mirofish-protocolo.md)
-- [Estado de licencia](LICENSE-STATUS.md)
-- [Protocolo de simulación sintética](research/mirofish-protocolo.md)
 - [Permisos y privacidad](product/permisos-y-privacidad.md)
 - [Modelo comercial en evaluación](product/modelo-comercial.md)
+
+### Investigación
+- [Plan de validación](research/plan-validacion.md)
+- [Protocolo integral de validación](research/protocolo-validacion-integral.md)
+- [Protocolo de entrevistas](research/protocolo-entrevistas.md)
+- [Análisis de entrevistas](research/analisis-entrevistas.md)
+- [Matriz de hipótesis y falsación](research/matriz-hipotesis.md)
+- [Registro operativo de investigación](research/registro-operativo.md)
+- [Consentimiento y tratamiento de datos](research/consentimiento-y-datos.md)
+- [Protocolo de simulación sintética](research/mirofish-protocolo.md)
+- [Auditoría técnica de MiroFish](research/mirofish-auditoria-tecnica.md)
+
+### Contribución y seguridad
+- [Estado de licencia](LICENSE-STATUS.md)
 - [Guía de contribución](CONTRIBUTING.md)
 - [Seguridad](SECURITY.md)
 
