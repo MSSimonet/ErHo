@@ -59,6 +59,13 @@ Cada decisión debe incluir:
 - **Consecuencia:** README y hoja de ruta apuntan a las fuentes vigentes. MiroFish queda congelado y no genera tareas activas. No abrir nuevas líneas documentales salvo necesidad demostrable.
 - **Límite:** esta consolidación no aprueba el trabajo de campo, no valida hipótesis comerciales y no define el producto final.
 
+
+### DEC-0009 — Hipótesis prioritaria de diferenciación
+- **Estado:** aceptada como prioridad de investigación; no como posicionamiento validado.
+- **Archivo:** [DEC-0009 — Hipótesis prioritaria de diferenciación](DEC-0009-hipotesis-diferenciacion.md).
+- **Decisión:** investigar si la persona mayor necesita y puede controlar directamente, de forma comprensible y revocable, qué información comparte y con quién. La revisión competitiva muestra que coordinación y permisos genéricos ya existen en alternativas.
+- **Límite:** no demuestra demanda ni ventaja competitiva; no autoriza funcionalidades, precios, desarrollo ni trabajo de campo. Este último sigue sujeto a DEC-0006.
+
 ## Gobernanza
 
 Las decisiones nuevas deben agregarse como archivos individuales (por ejemplo, DEC-0008-titulo.md). No reescribir decisiones históricas para ocultar cambios: cuando una decisión cambie, registrar una nueva y marcar la anterior como reemplazada.
