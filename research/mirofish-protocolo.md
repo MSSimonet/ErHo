@@ -1,69 +1,46 @@
 # Protocolo de simulación sintética para investigación — ErHo
 
 ## Propósito y límites
-MiroFish se considera una herramienta externa de exploración de escenarios. Puede ayudar a generar objeciones, situaciones límite y preguntas adicionales. Sus agentes son sintéticos: no representan una muestra real, no estiman prevalencia, aceptación, demanda ni disposición a pagar.
+MiroFish se conserva como opción externa para explorar escenarios ficticios, objeciones, situaciones límite y preguntas adicionales. Sus agentes son sintéticos: no representan una muestra real, no estiman prevalencia, aceptación, demanda, disposición a pagar ni comportamiento de personas reales.
 
-Los resultados nunca se mezclarán con entrevistas reales ni se presentarán como evidencia de mercado.
+Los resultados nunca se mezclarán con entrevistas reales ni se presentarán como evidencia de mercado. No se permite cargar entrevistas, notas, audios, transcripciones, consentimientos, contactos ni datos seudonimizados de participantes.
 
-## Estado técnico
-Pendiente de instalación, inspección local, revisión de licencia, configuración, análisis de dependencias, costes y pruebas. No se ha ejecutado una simulación para ErHo.
+## Estado técnico y autorización
+**NO INSTALADO NI EJECUTADO PARA ErHo.** La auditoría técnica preliminar y su revalidación recomiendan no instalarlo, no desplegarlo públicamente y no integrarlo en el código del producto mientras persistan los riesgos identificados.
 
-## Diseño de experimentos
-Realizar experimentos independientes para Argentina y España. Mantener constantes los ejes de investigación y adaptar únicamente el contexto local sustentado en fuentes. No introducir estereotipos ni asumir conductas por nacionalidad o edad.
+La existencia de este protocolo no autoriza instalación ni ejecución. Cualquier reconsideración requiere:
+1. identificar y fijar un commit candidato;
+2. revisar licencia, dependencias, scripts, servicios externos, secretos, telemetría y costes;
+3. revisar autenticación, autorización, CORS, claves, exposición de red, almacenamiento y borrado;
+4. preparar un entorno aislado, desechable y sin datos reales;
+5. aprobar diseño, perfiles, prompts y criterios de interpretación;
+6. registrar la decisión y la autorización antes de ejecutar.
 
-### Perfiles sintéticos
-- Persona mayor autónoma que no desea compartir información.
-- Persona mayor que acepta ayuda bajo condiciones propias.
-- Familiar que asume tareas de coordinación.
-- Familiar que vive lejos.
-- Familiar con baja disponibilidad.
-- Familiares con desacuerdos.
-- Persona que prefiere resolver la situación con herramientas existentes.
-- Participante crítico que no percibe necesidad de una plataforma.
+## Perfiles y escenarios
+Los perfiles vigentes están definidos en [Perfiles sintéticos](mirofish-perfiles-sinteticos.md). No se deben añadir atributos biográficos, diagnósticos, capacidad, ingresos ni hábitos que no estén definidos y justificados en el escenario.
 
-Los perfiles deben incluir diversidad de preferencias, hábitos y circunstancias. No simular diagnósticos ni inferir capacidad.
+Los escenarios posibles incluyen coordinación de tareas, distancia entre familiares, privacidad, desacuerdos, sobrecarga, revocación de permisos, rechazo de herramientas y alternativas existentes. Cada experimento debe formular una pregunta concreta y evitar inducir una respuesta.
 
-### Escenarios
-1. Coordinación de tareas.
-2. Familiar que vive lejos.
-3. Información que una persona decide no compartir.
-4. Desacuerdo entre familiares.
-5. Sobrecarga de una persona.
-6. Revocación de un permiso.
-7. Rechazo de una herramienta.
-8. Presentación neutral de una propuesta de solución, solo después de explorar el problema.
+## Protocolo de ejecución
+Aplicar [el protocolo de experimentación](mirofish-protocolo-experimentacion.md). Mantener constantes las variables que no se estén estudiando, registrar configuración y resultados, conservar contradicciones y clasificar artefactos.
+
+## Validación e interpretación
+Aplicar [Validación e interpretación de resultados](mirofish-validacion-resultados.md). Una salida sintética puede generar una pregunta para investigar; no confirma que esa situación exista en la población.
+
+El contraste con evidencia real se realiza fuera de MiroFish por el equipo investigador, una vez autorizado el trabajo de campo. No se copian registros de participantes al simulador.
 
 ## Instrucción base para agentes
-“Representá un perfil ficticio con preferencias, límites y contexto definidos. No presupongas que ErHo es necesario ni deseable. Explicá qué harías en una situación concreta y por qué. Podés rechazar la propuesta. No inventes datos sobre leyes, servicios o costumbres del país. Si falta información, indicá incertidumbre. La autonomía y la decisión de la persona acompañada deben tratarse como elementos centrales. No aceptes que el parentesco conceda acceso automático.”
-
-## Controles contra sesgos
-- Incluir agentes que rechazan la propuesta.
-- No premiar respuestas favorables.
-- Variar perfiles y condiciones.
-- Registrar prompt, parámetros, modelo, fecha y número de corridas.
-- Repetir escenarios con cambios controlados.
-- Separar observaciones emergentes de interpretaciones del equipo.
-- No convertir frecuencia de respuestas sintéticas en porcentajes poblacionales.
+“Representá únicamente el perfil ficticio y el escenario definidos. No presupongas que ErHo es necesario ni deseable. Podés rechazar la propuesta o pedir aclaraciones. No inventes datos biográficos, leyes, servicios, precios ni costumbres. Si falta información, indicá incertidumbre. No infieras incapacidad por edad ni consentimiento por parentesco. Explicá qué hecho del escenario sustenta tu respuesta.”
 
 ## Informe obligatorio
-- versión de configuración y escenario;
-- perfiles y supuestos;
-- resultados sintéticos;
-- objeciones y casos negativos;
-- preguntas nuevas para entrevistas;
-- límites, incertidumbres y posibles sesgos;
-- separación explícita de evidencia real.
-
-## Auditoría previa de la herramienta
-Antes de instalar:
-- verificar repositorio oficial y commit/tag;
-- confirmar licencia y obligaciones de redistribución/uso;
-- revisar requisitos de Node, Python y servicios externos;
-- identificar claves/API necesarias y costes;
-- inspeccionar dependencias, scripts y contenedores;
-- revisar manejo de archivos, secretos y telemetría;
-- no introducir información personal real;
-- ejecutar primero con datos ficticios no sensibles.
+- ID, versión y pregunta del experimento;
+- commit exacto, configuración, modelo/proveedor y parámetros;
+- perfiles y escenario versionados;
+- resultados sintéticos, contradicciones y artefactos;
+- preguntas nuevas que podrían investigarse;
+- costes, errores, límites e incertidumbres;
+- confirmación de que no se usaron datos personales reales;
+- decisión de cierre y borrado de temporales.
 
 ## Decisión de arquitectura
-MiroFish no se incorpora al código de producción de ErHo. Se mantiene como herramienta externa de investigación, salvo decisión futura documentada y revisión de licencia, seguridad y arquitectura.
+MiroFish no se incorpora al código de producción de ErHo. Se mantiene como herramienta externa potencial, aislada y exclusivamente sintética, sujeta a una nueva decisión documentada y a la aprobación de las puertas técnicas y metodológicas.
