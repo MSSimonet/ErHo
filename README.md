@@ -52,6 +52,7 @@ ErHo no pretende reemplazar servicios médicos, sociales ni de emergencia, ni re
 - [Matriz de hipótesis y falsación](research/matriz-hipotesis.md)
 - [Registro operativo de investigación](research/registro-operativo.md)
 - [Consentimiento y tratamiento de datos](research/consentimiento-y-datos.md)
+- [Matriz de cumplimiento Argentina–España](research/matriz-cumplimiento-argentina-espana.md)
 - [Protocolo de simulación sintética](research/mirofish-protocolo.md)
 - [Auditoría técnica de MiroFish](research/mirofish-auditoria-tecnica.md)
 
