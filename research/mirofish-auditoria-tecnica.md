@@ -122,3 +122,26 @@ Es una revisión estática preliminar, no una auditoría certificada ni una prue
 - [Issues de seguridad #306, #487, #488 y #489](https://github.com/666ghj/MiroFish/issues)
 - [Dependencias Python](https://github.com/666ghj/MiroFish/blob/main/backend/pyproject.toml) y [lockfile](https://github.com/666ghj/MiroFish/blob/main/backend/uv.lock)
 - [Licencia AGPL-3.0](https://github.com/666ghj/MiroFish/blob/main/LICENSE)
+
+
+## 8. Revalidación del repositorio upstream — 2026-12-15
+
+Se volvió a consultar el repositorio oficial y la rama `main` el 15/12/2026 mediante sus metadatos públicos y los archivos de configuración vigentes.
+
+- Repositorio: https://github.com/666ghj/MiroFish
+- Rama predeterminada: `main`.
+- HEAD observado: `7657031ac01184afe2cb220f5ee3545573b5e843` (commit del 01/10/2026).
+- Licencia declarada en metadatos: AGPL-3.0.
+- Archivos reexaminados: `backend/app/__init__.py`, `backend/app/config.py`, `backend/run.py` y `LICENSE`.
+
+Los puntos críticos de la revisión previa siguen presentes en el HEAD consultado:
+
+1. La fábrica Flask mantiene CORS comodín para `/api/*`.
+2. La clave secreta conserva el valor por defecto `mirofish-secret-key` si no se configura otra.
+3. El backend conserva `0.0.0.0` como host por defecto.
+4. Las rutas de API siguen registrándose sin que la fábrica examinada muestre una capa general de autenticación/autorización.
+5. La configuración mantiene como valores predeterminados un endpoint LLM compatible con OpenAI y un modelo `gpt-4o-mini`; la configuración efectiva depende de variables de entorno.
+
+Esta revalidación confirma que el commit observado en la auditoría anterior sigue siendo el HEAD de `main` al momento de la consulta; no demuestra que no existan ramas, forks o cambios no fusionados. Tampoco constituye una auditoría completa ni una prueba de explotación. No se instalaron paquetes ni se ejecutó el sistema.
+
+**Dictamen actualizado:** se mantiene la recomendación de no instalar, no desplegar públicamente y no integrar MiroFish en ErHo. La opción de un ensayo futuro solo puede reconsiderarse tras una revisión técnica completa y controles compensatorios verificables.
