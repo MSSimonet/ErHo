@@ -35,7 +35,6 @@ MiroFish puede seguir considerándose, en el futuro, como experimento local aisl
 - [Issue #488 — Cross-Tenant IPC Command Injection](https://github.com/666ghj/MiroFish/issues/488): abierto en la consulta; reporta que IDs de simulación influyen en rutas IPC y que el proceso de simulación acepta comandos desde archivos IPC. La implementación actual conserva una comunicación IPC basada en archivos; no se ejecutó una prueba de explotación.
 - [Issue #489 — Arbitrary SQLite Database Read](https://github.com/666ghj/MiroFish/issues/489): abierto en la consulta; reporta traversal mediante el parámetro `platform` en endpoints de posts/comments. Debe comprobarse la corrección exacta de esas rutas antes de cualquier uso.
 - [Issue #306 — Path traversal via unsanitized IDs](https://github.com/666ghj/MiroFish/issues/306): abierto en la consulta; se relaciona con IDs de proyecto, simulación y reporte.
-- [CVE-2026-7042](https://github.com/advisories/GHSA-wr9f-cr47-6784) y [CVE-2026-7059](https://dbu.gs/vulnerability/PT-2026-35238): avisos publicados sobre versiones anteriores. No se deben atribuir automáticamente a la rama actual sin comparar el código vulnerable y el parche.
 - [Issue #483 — Werkzeug Remote Code Execution](https://github.com/666ghj/MiroFish/issues/483): figura cerrado. La configuración actual establece DEBUG por defecto en falso; eso reduce el riesgo concreto de depurador expuesto, pero no corrige las carencias de autenticación/autorización anteriores.
 
 La FAQ del proyecto también advierte expresamente que la configuración por defecto no es apta para un servicio público multiusuario y enumera CORS comodín, secreto por defecto, ausencia de identidad/tenancy y problemas de validación de rutas.
@@ -51,7 +50,7 @@ La FAQ del proyecto también advierte expresamente que la configuración por def
 
 ### Estado de vulnerabilidades
 
-Un servicio externo de análisis automatizado consultado muestra numerosas alertas en el lockfile Python, incluidas alertas de severidad alta/crítica en dependencias transitivas. **No se consideran vulnerabilidades confirmadas de ErHo ni un resultado reproducido por esta auditoría:** el informe agregado puede incluir duplicados, paquetes no alcanzables o avisos cuya versión afectada debe contrastarse. La FAQ del proyecto, basada en una revisión anterior de julio de 2026, reportaba cero vulnerabilidades conocidas en los lockfiles npm en ese momento; ese dato histórico no acredita el estado actual.
+La FAQ oficial del proyecto (#726), actualizada el 8 de agosto de 2026 y verificada por sus autores contra un commit de julio, indica que `npm audit` de raíz y frontend reportaban cero vulnerabilidades conocidas en ese momento. Ese resultado **no cubre dependencias Python ni garantiza el estado del commit revisado aquí**. Los lockfiles actuales sí permiten reproducir una auditoría, pero en esta revisión no se ejecutó OSV-Scanner, `npm audit`, ni se generó un SBOM.
 
 Antes de instalar se requiere ejecutar, sobre el commit exacto y en un entorno aislado:
 1. OSV-Scanner o herramienta equivalente sobre `uv.lock` y ambos lockfiles npm disponibles.
