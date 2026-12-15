@@ -42,5 +42,16 @@ Cada decisión debe incluir:
 - **Decisión:** cualquier simulación multiagente se utilizará para generar hipótesis y escenarios, nunca como sustituto de entrevistas ni como evidencia estadística de demanda.
 - **Consecuencia:** los resultados sintéticos se identificarán y almacenarán separados de los testimonios reales.
 
+### DEC-0006 — Condiciones previas al trabajo de campo
+- **Estado:** aceptada como condición de preparación.
+- **Archivo:** [DEC-0006 — Condiciones previas al trabajo de campo](DEC-0006-trabajo-de-campo-y-datos.md).
+- **Decisión:** no iniciar reclutamiento ni entrevistas hasta completar y aprobar las condiciones jurídicas, informativas, operativas y de privacidad para el país y modalidad correspondientes.
+
+### DEC-0007 — MiroFish como laboratorio externo y sintético
+- **Estado:** aceptada como criterio de arquitectura y gobernanza; ejecución técnica no autorizada.
+- **Archivo:** [DEC-0007 — MiroFish como laboratorio externo y sintético](DEC-0007-mirofish-laboratorio-sintetico.md).
+- **Decisión:** conservarlo como opción externa, aislada y exclusivamente sintética; no instalar, ejecutar, desplegar públicamente ni integrar hasta superar la revisión técnica y metodológica.
+
 ## Gobernanza
-Las decisiones nuevas deben agregarse como archivos individuales (por ejemplo, DEC-0006-titulo.md). No reescribir decisiones históricas para ocultar cambios: cuando una decisión cambie, registrar una nueva y marcar la anterior como reemplazada.
+
+Las decisiones nuevas deben agregarse como archivos individuales (por ejemplo, DEC-0008-titulo.md). No reescribir decisiones históricas para ocultar cambios: cuando una decisión cambie, registrar una nueva y marcar la anterior como reemplazada.
