@@ -1,7 +1,7 @@
 # Registro operativo de investigación — ErHo
 
 ## Propósito
-Controlar reclutamiento, entrevistas, consentimiento, incidencias y análisis. No almacenar nombres ni datos de contacto aquí.
+Controlar reclutamiento, entrevistas, consentimiento, incidencias y análisis. No almacenar nombres ni datos de contacto aquí. Este archivo es una plantilla; las filas de ejemplo no representan participantes reales.
 
 ## Identificadores
 - AR-F01: familiar, Argentina.
@@ -14,15 +14,15 @@ Son códigos seudónimos. Si existe una llave de identidad, guardarla por separa
 ## Estados
 Pendiente de reclutamiento; invitado; aceptó; rechazó; programada; realizada; cancelada; requiere seguimiento; codificada; revisada.
 
-## Registro de participantes (plantilla)
-| Código | País | Perfil | Estado | Consentimiento | Grabación autorizada | Fecha |
-|---|---|---|---|---|---|---|
-| AR-F01 | AR | Familiar | Pendiente | Pendiente | Pendiente | — |
-| AR-P01 | AR | Persona mayor | Pendiente | Pendiente | Pendiente | — |
-| ES-F01 | ES | Familiar | Pendiente | Pendiente | Pendiente | — |
-| ES-P01 | ES | Persona mayor | Pendiente | Pendiente | Pendiente | — |
+## Registro de participantes — plantilla
+| Código | País | Perfil | Cohorte | Estado | Consentimiento | Grabación autorizada | Fecha |
+|---|---|---|---|---|---|---|---|
+| AR-F-P01 | AR | Familiar | Piloto | Pendiente | Pendiente | Pendiente | — |
+| AR-P-P01 | AR | Persona mayor | Piloto | Pendiente | Pendiente | Pendiente | — |
+| ES-F01 | ES | Familiar | Principal | Pendiente | Pendiente | Pendiente | — |
+| ES-P01 | ES | Persona mayor | Principal | Pendiente | Pendiente | Pendiente | — |
 
-Agregar filas reales al reclutar. No completar datos ficticios como participantes reales.
+Agregar filas reales al reclutar. No completar datos ficticios como participantes reales. Los códigos de ejemplo deben sustituirse por códigos definitivos consecutivos al aprobar el registro operativo.
 
 ## Seguimiento de entrevistas
 | Código | Guion | Realizada | Duración | Episodios concretos | Codificación | Segunda revisión |
@@ -35,13 +35,13 @@ Registrar código, pregunta afectada, tipo, descripción no identificatoria, imp
 ## Consentimiento
 Registrar por separado información de privacidad entregada, consentimiento para participar, autorización opcional para grabar, fecha y forma de obtención, retiro o cambio de preferencia.
 
-No iniciar entrevistas hasta completar responsable, contacto, finalidad, base jurídica, destinatarios, conservación y procedimiento de derechos.
+No iniciar invitaciones, reclutamiento ni entrevistas hasta completar responsable, contacto, finalidad, base jurídica, destinatarios, conservación y procedimiento de derechos, y obtener la revisión local requerida.
 
 ## Piloto
-Objetivo preliminar: cuatro entrevistas en Argentina (dos familiares y dos personas mayores). El piloto prueba el instrumento, no la demanda. Documentar comprensión, neutralidad, duración, comodidad y calidad de episodios.
+Objetivo preliminar: cuatro entrevistas en Argentina (dos familiares y dos personas mayores). El piloto prueba el instrumento, no la demanda. No se contabiliza automáticamente en las 40 entrevistas de la muestra principal. Tras el piloto, documentar si las entrevistas son metodológicamente comparables y si el guion sufrió cambios sustanciales; registrar una decisión explícita antes de incorporarlas o excluirlas del análisis principal.
 
-## Panel de avance
-Previsión inicial: 20 entrevistas por país (15 familiares y 5 personas mayores). Meta exploratoria, no representativa. Ajustar si aparecen perfiles ausentes o sesgos de selección.
+## Muestra principal
+Previsión inicial: 20 entrevistas por país (15 familiares y 5 personas mayores). Meta exploratoria, no representativa. Ajustar si aparecen perfiles ausentes o sesgos de selección. La muestra principal se analiza separada del piloto salvo decisión metodológica documentada.
 
 ## Protección
 No registrar nombres, teléfonos, domicilios, documentos, diagnósticos ni historias clínicas. Mantener consentimientos y llave de identidad separados. No incorporar audios, transcripciones identificables ni datos reales a simuladores o servicios externos.
