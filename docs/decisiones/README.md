@@ -52,6 +52,13 @@ Cada decisión debe incluir:
 - **Archivo:** [DEC-0007 — MiroFish como laboratorio externo y sintético](DEC-0007-mirofish-laboratorio-sintetico.md).
 - **Decisión:** conservarlo como opción externa, aislada y exclusivamente sintética; no instalar, ejecutar, desplegar públicamente ni integrar hasta superar la revisión técnica y metodológica.
 
+### DEC-0008 — Consolidación documental y foco de ejecución
+- **Estado:** aceptada como criterio operativo.
+- **Fecha:** 2026-12-15.
+- **Decisión:** mantener dos documentos maestros de trabajo: `research/investigacion.md` y `research/privacidad-y-consentimiento.md`. Los documentos duplicados anteriores se conservan como referencias históricas sustituidas.
+- **Consecuencia:** README y hoja de ruta apuntan a las fuentes vigentes. MiroFish queda congelado y no genera tareas activas. No abrir nuevas líneas documentales salvo necesidad demostrable.
+- **Límite:** esta consolidación no aprueba el trabajo de campo, no valida hipótesis comerciales y no define el producto final.
+
 ## Gobernanza
 
 Las decisiones nuevas deben agregarse como archivos individuales (por ejemplo, DEC-0008-titulo.md). No reescribir decisiones históricas para ocultar cambios: cuando una decisión cambie, registrar una nueva y marcar la anterior como reemplazada.
