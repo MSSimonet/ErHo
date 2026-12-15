@@ -33,6 +33,7 @@ ErHo no pretende reemplazar servicios médicos, sociales ni de emergencia, ni re
 | MVP | Pendiente de validación |
 | Arquitectura y stack | Pendientes |
 | Implementación de producto | No iniciada / no acreditada en este repositorio |
+| Simulación sintética | Marco metodológico documentado; MiroFish no instalado ni ejecutado para ErHo |
 
 ## Documentación
 
@@ -54,8 +55,13 @@ ErHo no pretende reemplazar servicios médicos, sociales ni de emergencia, ni re
 - [Consentimiento y tratamiento de datos](research/consentimiento-y-datos.md)
 - [Matriz de cumplimiento Argentina–España](research/matriz-cumplimiento-argentina-espana.md)
 - [Arquitectura de datos e inventario de proveedores](docs/arquitectura-datos-y-proveedores.md)
-- [Protocolo de simulación sintética](research/mirofish-protocolo.md)
-- [Auditoría técnica de MiroFish](research/mirofish-auditoria-tecnica.md)
+
+### Simulación sintética y MiroFish
+- [Protocolo general de simulación sintética](research/mirofish-protocolo.md)
+- [Auditoría técnica preliminar de MiroFish](research/mirofish-auditoria-tecnica.md)
+- [Perfiles sintéticos](research/mirofish-perfiles-sinteticos.md)
+- [Protocolo de experimentación](research/mirofish-protocolo-experimentacion.md)
+- [Validación e interpretación de resultados](research/mirofish-validacion-resultados.md)
 
 ### Contribución y seguridad
 - [Estado de licencia](LICENSE-STATUS.md)
