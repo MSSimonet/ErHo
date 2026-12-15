@@ -75,6 +75,12 @@ Esta matriz traduce el diseño actual de entrevistas de ErHo en controles verifi
 | AR-12 | Conservación y eliminación | Definir plazo para notas, grabaciones, transcripciones, contacto y llave; aplicar borrado verificable | Política de retención y registro de eliminación | Pendiente |
 | AR-13 | Incidentes | Establecer respuesta y contacto con autoridad/afectados cuando corresponda | Procedimiento y registro de incidentes | Pendiente |
 
+### Actualización normativa identificada durante la revisión
+
+La Resolución AAIP 188/2026 fue publicada en el Boletín Oficial el 25/11/2026 y entró en vigencia desde su publicación. Aprueba cláusulas contractuales modelo del Comité Consultivo del Convenio 108 para transferencias entre responsables, entre responsables y encargados, y entre encargados. La matriz debe considerar estos modelos junto con los modelos RIPD adoptados por Resolución AAIP 198/2023 y los instrumentos anteriores, según el tipo de flujo y el supuesto concreto. Esta novedad no cambia la conclusión sobre la transferencia Argentina–UE cuando el destino es adecuado, pero sí importa si se usan proveedores o subencargados en destinos no adecuados. No elegir una cláusula sin revisar el flujo y el rol de cada parte.
+
+Fuente oficial: https://www.boletinoficial.gob.ar/detalleAviso/primera/350736/20261125?anexos=1
+
 ### Autoridad y fuentes oficiales — Argentina
 
 - AAIP, obligaciones de responsables: https://www.argentina.gob.ar/aaip/datospersonales/responsables/obligaciones
