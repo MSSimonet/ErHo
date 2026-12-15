@@ -10,7 +10,7 @@ Este guion es un instrumento cualitativo de descubrimiento. No es una encuesta, 
 
 **Regla de inicio:** no presentar ErHo ni describir una solución antes de completar el bloque de experiencia actual. No intentar confirmar las hipótesis; buscar también ejemplos que las contradigan.
 
-**Duración orientativa:** 30–45 minutos. Se puede acortar si la persona lo prefiere.
+**Duración orientativa:** 30–45 minutos. Es una estimación, no una cuota; se puede acortar, pausar o terminar según la comodidad de la persona.
 
 ---
 
@@ -25,7 +25,7 @@ Antes de comenzar:
 - Buscar un espacio privado y sin interrupciones. No entrevistar a la persona mayor a través del familiar.
 - Recordar que el participante puede omitir preguntas, pausar o terminar sin dar explicaciones.
 
-No pedir nombres ni detalles que permitan identificar a la persona mayor u otros familiares. Si aparecen espontáneamente, no registrarlos en las notas.
+No pedir nombres ni detalles que permitan identificar a la persona mayor u otros familiares. Si aparecen espontáneamente, no registrarlos en las notas. Si se mencionan datos de salud u otra información sensible no prevista, no profundizar, interrumpir con tacto y excluirlos del registro; si quedaron grabados, aplicar el procedimiento aprobado de revisión y eliminación.
 
 ## 2. Apertura — leer en voz alta
 
@@ -57,7 +57,7 @@ No presuponer que existe un problema ni que el familiar tiene responsabilidad pr
 6. Pensando en la última ocasión en que tuviste que coordinar algo relacionado con esa ayuda, ¿qué pasó?
 7. ¿Cuándo ocurrió, aproximadamente?
 8. ¿Qué había que resolver?
-9. ¿Qué personas participaron y qué hizo cada una?
+9. ¿Qué personas participaron y qué hizo cada una? Para cada dato importante, distinguir si lo observaste directamente, te lo contó alguien o lo estás suponiendo.
 10. ¿Cómo se comunicaron y qué herramientas o medios utilizaron?
 11. ¿Qué ocurrió desde el comienzo hasta que se resolvió —o quedó sin resolver—?
 12. ¿Qué parte resultó sencilla?
@@ -139,7 +139,7 @@ No defender la idea ni responder objeciones como vendedor. Registrar rechazo, in
 ## 10. Cierre
 
 49. ¿Hay algo importante sobre la organización familiar que no te haya preguntado?
-50. ¿Hay algo de lo que hablamos que preferís que no quede en las notas, dentro de los límites explicados en la información de privacidad?
+50. ¿Tenés alguna pregunta sobre cómo se tratarán tus datos o sobre el procedimiento para solicitar el retiro, tal como se explicó en la información para participantes?
 
 Agradecer. No pedir contactos de otras personas en ese momento ni presionar para participar en pruebas futuras.
 
@@ -178,4 +178,4 @@ Después de cada piloto, revisar:
 - ¿Hubo preguntas incómodas, repetidas, ambiguas o difíciles de responder?
 - ¿La duración fue razonable?
 
-No modificar el guion para obtener respuestas más favorables. Documentar cambios y asignar una nueva versión antes de continuar.
+No modificar el guion para obtener respuestas más favorables. Documentar cambios y asignar una nueva versión antes de continuar. La fase de concepto solo puede realizarse si la Etapa 0 está aprobada y el responsable de investigación habilitó expresamente esa fase.
