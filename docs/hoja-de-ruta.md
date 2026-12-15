@@ -22,6 +22,17 @@ La hoja de ruta expresa resultados y dependencias, no fechas ficticias. Cada eta
 
 **Salida:** informe de evidencia y recomendación de producto.
 
+## 1A. Laboratorio de escenarios sintéticos (complementario, no sustitutivo)
+- [x] Definir el papel de MiroFish como herramienta externa de exploración.
+- [x] Documentar perfiles sintéticos, protocolo de experimentación y límites de inferencia.
+- [x] Registrar la separación entre datos sintéticos y datos de investigación real.
+- [ ] Repetir auditoría técnica y de dependencias sobre un commit candidato.
+- [ ] Revisar licencia, servicios externos, costes y tratamiento de datos.
+- [ ] Preparar entorno aislado y desechable, solo si la auditoría permite reconsiderar el uso.
+- [ ] Ejecutar un experimento ficticio piloto y documentar utilidad, errores y costes, solo tras autorización G0–G4.
+
+**Estado:** documentación metodológica completada; MiroFish no instalado ni ejecutado para ErHo. Esta etapa no habilita entrevistas ni sustituye la validación real.
+
 ## 2. Definición funcional
 - [ ] Priorizar segmento y problema inicial.
 - [ ] Definir roles, recorridos y casos límite.
