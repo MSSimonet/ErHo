@@ -1,74 +1,76 @@
 # Hoja de ruta
 
-La hoja de ruta expresa resultados y dependencias, no fechas ficticias. Cada etapa se cierra con evidencia revisable.
+La hoja de ruta expresa resultados y dependencias, no fechas ficticias. Cada etapa se cierra con evidencia revisable. La prioridad es reducir incertidumbre sobre el problema y el modelo de adopción; no producir más documentación ni adelantar tecnología.
 
-## 0. Fundamentos
+## 0. Fundamentos y control
+
 - [x] Nombre oficial: ErHo.
-- [x] Mercados iniciales de investigación: Argentina y España.
+- [x] Mercados iniciales de investigación: Argentina y España, analizados por separado.
 - [x] Principios de autonomía, consentimiento, privacidad y calidad.
-- [x] Plan exploratorio preliminar de 40 entrevistas.
+- [x] Decisión de validar antes de construir un MVP.
+- [x] Consolidación de metodología y privacidad en dos documentos maestros.
 - [ ] Confirmar titularidad, licencia y política de publicación del repositorio.
 
-**Salida:** visión, principios y reglas de gobernanza documentados.
+**Salida:** visión, principios, gobernanza y documentos operativos únicos.
 
-## 1. Validación del problema
-- [ ] Preparar reclutamiento, guiones y consentimiento de investigación.
-- [ ] Entrevistar familiares y personas mayores en Argentina.
-- [ ] Entrevistar familiares y personas mayores en España.
-- [ ] Analizar cada perfil y país por separado.
-- [ ] Contrastar alternativas actuales, frecuencia, impacto y costes del problema.
-- [ ] Evaluar disposición real a probar y pagar.
-- [ ] Registrar decisión: avanzar, modificar o detener.
+## 1. Definir la hipótesis comercial
 
-**Salida:** informe de evidencia y recomendación de producto.
+Resolver, sin asumir que familiares y personas mayores tienen intereses coincidentes:
 
-## 1A. Laboratorio de escenarios sintéticos (complementario, no sustitutivo)
-- [x] Definir el papel de MiroFish como herramienta externa de exploración.
-- [x] Documentar perfiles sintéticos, protocolo de experimentación y límites de inferencia.
-- [x] Registrar la separación entre datos sintéticos y datos de investigación real.
-- [ ] Repetir auditoría técnica y de dependencias sobre un commit candidato.
-- [ ] Revisar licencia, servicios externos, costes y tratamiento de datos.
-- [ ] Preparar entorno aislado y desechable, solo si la auditoría permite reconsiderar el uso.
-- [ ] Ejecutar un experimento ficticio piloto y documentar utilidad, errores y costes, solo tras autorización G0–G4.
+- situación concreta que ErHo resolvería mejor que WhatsApp, llamadas y organización informal;
+- usuario principal y beneficiario;
+- quién impulsa la adopción, quién administra y quién paga;
+- alternativa actual y coste de no cambiar;
+- motivo suficiente para probar y, eventualmente, pagar.
 
-**Estado:** documentación metodológica completada; MiroFish no instalado ni ejecutado para ErHo. Esta etapa no habilita entrevistas ni sustituye la validación real.
+**Salida:** una hipótesis de producto y segmento, escrita de forma falsable, con sus principales riesgos. No diseñar funcionalidades detalladas todavía.
 
-## 2. Definición funcional
-- [ ] Priorizar segmento y problema inicial.
-- [ ] Definir roles, recorridos y casos límite.
-- [ ] Aprobar alcance del MVP y criterios de aceptación.
-- [ ] Diseñar matriz de permisos y consentimiento.
-- [ ] Definir requisitos de accesibilidad.
-- [ ] Completar análisis legal y de privacidad por país.
-- [ ] Validar planes Free, Básico y Premium.
+## 2. Habilitar investigación
 
-**Salida:** especificación funcional aprobada.
+Documento rector: [Investigación](../research/investigacion.md). Salvaguardas y aprobación: [Privacidad y consentimiento](../research/privacidad-y-consentimiento.md) y [DEC-0006](decisiones/DEC-0006-trabajo-de-campo-y-datos.md).
 
-## 3. Diseño técnico
-- [ ] Comparar arquitectura y tecnologías según requisitos reales.
-- [ ] Definir modelo de dominio, datos y límites de confianza.
-- [ ] Diseñar autenticación, autorización y auditoría.
-- [ ] Definir estrategia de pruebas, despliegue, observabilidad y recuperación.
-- [ ] Realizar modelado de amenazas y revisión de privacidad.
+- [ ] Identificar responsable y roles.
+- [ ] Definir finalidad, datos mínimos, base jurídica y canales de derechos/retiro por país.
+- [ ] Seleccionar y revisar proveedores, ubicaciones, accesos y conservación.
+- [ ] Completar revisión profesional local y evaluación ética/institucional cuando corresponda.
+- [ ] Aprobar por escrito instrumentos y modalidad para cada país.
+- [ ] Autorizar expresamente reclutamiento y entrevistas.
 
-**Salida:** arquitectura técnica y plan de calidad aprobados.
+**Bloqueo vigente:** no iniciar contacto, reclutamiento ni entrevistas en Argentina ni España.
 
-## 4. MVP y piloto
-- [ ] Implementar únicamente funcionalidades aprobadas.
-- [ ] Incorporar pruebas unitarias, integración y extremo a extremo.
-- [ ] Ejecutar pruebas de seguridad, accesibilidad y rendimiento.
-- [ ] Pilotear con participantes bajo consentimiento.
-- [ ] Medir activación, uso, retención, incidencias y valor percibido.
-- [ ] Corregir antes de ampliar el alcance.
+## 3. Ejecutar piloto metodológico
 
-**Salida:** piloto evaluado con métricas y decisión documentada.
+Solo después de habilitar la etapa 2. Propuesta inicial: cuatro entrevistas en Argentina (dos familiares y dos personas mayores), separadas de la muestra principal. El piloto evalúa comprensión, neutralidad, accesibilidad y duración; no valida demanda ni permite generalizar.
 
-## 5. Preparación de lanzamiento
-- [ ] Revisión jurídica, operativa y de seguridad.
-- [ ] Soporte, gestión de incidentes y continuidad.
-- [ ] Condiciones comerciales y fiscales por país.
-- [ ] Monitoreo, copias de seguridad y recuperación probada.
-- [ ] Lanzamiento gradual y seguimiento.
+**Salida:** instrumento revisado o decisión de no continuar.
 
-## Regla de avance
-Una tarea solo se marca como terminada cuando existe evidencia: documento aprobado, prueba ejecutada, decisión registrada o comportamiento funcional verificado.
+## 4. Validar problema y modelo de adopción
+
+Si el piloto no revela fallas graves, continuar con una primera tanda acotada en Argentina. Ampliar únicamente si quedan preguntas críticas sin resolver. Contrastar España después, con análisis separado y revisión de condiciones locales.
+
+La distribución exploratoria de 40 entrevistas (20 por país: 15 familiares y 5 personas mayores) es una referencia de planificación, no una cuota obligatoria ni una muestra representativa.
+
+**Salida:** evidencia favorable y contraria por hipótesis, país y perfil; definición del problema, segmento, alternativas, adopción y señales económicas.
+
+## 5. Decidir si construir
+
+- [ ] Problema relevante demostrado con episodios y consecuencias.
+- [ ] Persona mayor y familiares expresan condiciones de uso compatibles con autonomía.
+- [ ] Usuario, impulsor, comprador y pagador identificados.
+- [ ] Alternativas actuales y razón de cambio comprendidas.
+- [ ] Alcance mínimo y riesgos prioritarios definidos.
+- [ ] Viabilidad legal, operativa y económica preliminar revisada.
+
+**Salida:** decisión explícita de construir un MVP, reformular ErHo o detener el proyecto.
+
+## Fuera de foco por ahora
+
+- MiroFish: congelado; no instalar, ejecutar, auditar de nuevo ni integrar.
+- Arquitectura detallada, elección de stack y proveedores de producción.
+- Planes comerciales Free/Premium, precios y funcionalidades avanzadas.
+- Desarrollo del MVP antes de la decisión de etapa 5.
+- Nuevos documentos que repitan material ya incluido en los dos documentos maestros.
+
+## Criterio de avance
+
+Una tarea entra en curso solo si reduce una incertidumbre crítica, satisface una dependencia real o produce evidencia necesaria para la siguiente decisión.
