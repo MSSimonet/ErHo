@@ -1,0 +1,46 @@
+# Registro de decisiones
+
+Este directorio conserva decisiones relevantes, su contexto y su estado. Una decisión no se considera aprobada por aparecer en una conversación: debe registrarse aquí con fecha, responsable y alcance.
+
+## Formato recomendado
+
+Cada decisión debe incluir:
+- Identificador consecutivo (DEC-0001).
+- Fecha.
+- Estado: propuesta, aceptada, reemplazada o descartada.
+- Contexto y problema.
+- Opciones consideradas.
+- Decisión y justificación.
+- Consecuencias y riesgos.
+- Evidencia o documentos relacionados.
+- Condiciones para revisarla.
+
+## Decisiones de base registradas
+
+### DEC-0001 — Nombre del proyecto
+- **Estado:** aceptada.
+- **Decisión:** el nombre del proyecto es ErHo.
+- **Consecuencia:** utilizar ErHo de forma consistente en documentación y producto.
+
+### DEC-0002 — Principio rector de producto
+- **Estado:** aceptada como principio de diseño.
+- **Decisión:** la autonomía y dignidad de la persona acompañada orientan el producto.
+- **Consecuencia:** el parentesco no concede acceso automático; los permisos deben ser explícitos, comprensibles, limitados y revocables.
+
+### DEC-0003 — Mercados iniciales de investigación
+- **Estado:** aceptada para investigación.
+- **Decisión:** estudiar Argentina y España por separado.
+- **Consecuencia:** no combinar muestras, condiciones económicas, prácticas ni análisis jurídicos antes de completar evaluaciones independientes.
+
+### DEC-0004 — Validación antes del MVP
+- **Estado:** aceptada.
+- **Decisión:** no iniciar el desarrollo del MVP hasta contar con evidencia suficiente del problema, aceptación, alcance y viabilidad.
+- **Consecuencia:** la hoja de ruta prioriza investigación y definición antes del diseño técnico detallado.
+
+### DEC-0005 — Uso de simulaciones sintéticas
+- **Estado:** aceptada como método complementario sujeto a auditoría.
+- **Decisión:** cualquier simulación multiagente se utilizará para generar hipótesis y escenarios, nunca como sustituto de entrevistas ni como evidencia estadística de demanda.
+- **Consecuencia:** los resultados sintéticos se identificarán y almacenarán separados de los testimonios reales.
+
+## Gobernanza
+Las decisiones nuevas deben agregarse como archivos individuales (por ejemplo, DEC-0006-titulo.md). No reescribir decisiones históricas para ocultar cambios: cuando una decisión cambie, registrar una nueva y marcar la anterior como reemplazada.
