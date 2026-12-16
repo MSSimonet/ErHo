@@ -53,7 +53,7 @@ Cada decisión debe incluir:
 - **Decisión:** conservarlo como opción externa, aislada y exclusivamente sintética; no instalar, ejecutar, desplegar públicamente ni integrar hasta superar la revisión técnica y metodológica.
 
 ### DEC-0008 — Consolidación documental y foco de ejecución
-- **Estado:** aceptada como criterio operativo.
+- **Estado:** reemplazada en parte por DEC-0010 (2026-12-16): `research/investigacion.md` pasó al archivo; `research/privacidad-y-consentimiento.md` sigue vigente.
 - **Fecha:** 2026-12-15.
 - **Decisión:** mantener dos documentos maestros de trabajo: `research/investigacion.md` y `research/privacidad-y-consentimiento.md`. Los documentos duplicados anteriores se conservan como referencias históricas sustituidas.
 - **Consecuencia:** README y hoja de ruta apuntan a las fuentes vigentes. MiroFish queda congelado y no genera tareas activas. No abrir nuevas líneas documentales salvo necesidad demostrable.
@@ -61,10 +61,17 @@ Cada decisión debe incluir:
 
 
 ### DEC-0009 — Hipótesis prioritaria de diferenciación
-- **Estado:** aceptada como prioridad de investigación; no como posicionamiento validado.
+- **Estado:** reemplazada por DEC-0010 (2026-12-16).
 - **Archivo:** [DEC-0009 — Hipótesis prioritaria de diferenciación](DEC-0009-hipotesis-diferenciacion.md).
 - **Decisión:** investigar si la persona mayor necesita y puede controlar directamente, de forma comprensible y revocable, qué información comparte y con quién. La revisión competitiva muestra que coordinación y permisos genéricos ya existen en alternativas.
 - **Límite:** no demuestra demanda ni ventaja competitiva; no autoriza funcionalidades, precios, desarrollo ni trabajo de campo. Este último sigue sujeto a DEC-0006.
+
+### DEC-0010 — Nuevo enfoque: ErHo es para la persona mayor independiente
+- **Estado:** aceptada.
+- **Fecha:** 2026-12-16.
+- **Archivo:** [DEC-0010 — Nuevo enfoque](DEC-0010-enfoque-persona-mayor-independiente.md).
+- **Decisión:** la usuaria de ErHo es la persona mayor que todavía es independiente, no la familia ni la cuidadora. ErHo se organiza en ErHo ayuda ("Ayuda cuando yo la pido"), agenda, trámites ("Mi jubilación bajo control"), seguridad, y tres partes vacías (salud, servicios y un módulo extra).
+- **Límite:** no valida las ideas ni autoriza desarrollo ni entrevistas; estas siguen sujetas a DEC-0004 y DEC-0006.
 
 ## Gobernanza
 

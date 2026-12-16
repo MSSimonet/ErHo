@@ -1,7 +1,7 @@
 # DEC-0009 — Hipótesis prioritaria de diferenciación a validar
 
 - **Fecha:** 2026-12-15.
-- **Estado:** aceptada como prioridad de investigación; no aprobada como posicionamiento ni decisión de producto.
+- **Estado:** reemplazada por [DEC-0010](DEC-0010-enfoque-persona-mayor-independiente.md) el 2026-12-16. Se conserva como historial.
 
 ## Contexto
 
@@ -11,7 +11,7 @@ La revisión inicial de alternativas públicas identifica productos que ya ofrec
 
 Priorizar la investigación de esta pregunta: **¿existe una necesidad relevante y no resuelta para que la propia persona mayor pueda comprender, decidir, revisar y modificar de forma sencilla qué información comparte, con quién y para qué, dentro de una coordinación familiar?**
 
-La hipótesis y sus límites están desarrollados en [Alternativas competitivas](../../research/alternativas-competitivas.md).
+La hipótesis y sus límites están desarrollados en [Alternativas competitivas](../../archivo/enfoque-familiar-2026-12-15/alternativas-competitivas.md).
 
 ## Consecuencias
 

@@ -14,10 +14,10 @@
 - **Licencia:** el repositorio MiroFish declara AGPL-3.0. No copiar ni modificar su código dentro de ErHo sin revisión específica de las obligaciones aplicables.
 - **Consecuencia:** se documentan perfiles sintéticos, protocolo de experimentación y marco de validación. El estado actual es **NO EJECUTADO**; la auditoría técnica existente sigue siendo preliminar y no equivale a una auditoría certificada.
 - **Documentos relacionados:**
-  - `research/mirofish-protocolo.md`
-  - `research/mirofish-auditoria-tecnica.md`
-  - `research/mirofish-perfiles-sinteticos.md`
-  - `research/mirofish-protocolo-experimentacion.md`
-  - `research/mirofish-validacion-resultados.md`
+  - `archivo/mirofish/mirofish-protocolo.md`
+  - `archivo/mirofish/mirofish-auditoria-tecnica.md`
+  - `archivo/mirofish/mirofish-perfiles-sinteticos.md`
+  - `archivo/mirofish/mirofish-protocolo-experimentacion.md`
+  - `archivo/mirofish/mirofish-validacion-resultados.md`
   - `docs/arquitectura-datos-y-proveedores.md`
 - **Revisión:** antes de cualquier instalación, ejecución, cambio de proveedor, uso de datos o integración de código.

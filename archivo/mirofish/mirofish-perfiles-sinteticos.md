@@ -1,3 +1,5 @@
+> **CONGELADO.** MiroFish no se instala, ejecuta ni integra ([DEC-0007](../../docs/decisiones/DEC-0007-mirofish-laboratorio-sintetico.md)). Este documento se conserva como antecedente.
+
 # Perfiles sintéticos para experimentos ErHo
 
 **Versión:** 1.0  

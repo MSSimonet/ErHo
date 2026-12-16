@@ -1,33 +1,46 @@
 # Permisos, consentimiento y privacidad
 
-## Principio rector
-La persona titular conserva el control sobre qué información comparte, con quién, para qué finalidad y durante cuánto tiempo. El parentesco o la pertenencia a un grupo familiar no conceden acceso automático.
+**Actualizado:** 2026-12-16, con el nuevo enfoque ([DEC-0010](../docs/decisiones/DEC-0010-enfoque-persona-mayor-independiente.md)). Es una propuesta de diseño: nada está construido.
 
-## Modelo de autorización
-Se evaluará un modelo combinado: roles generales para simplificar tareas habituales y permisos específicos por recurso, acción y finalidad. Es una propuesta de diseño, no una arquitectura ya implementada.
+## La regla
+
+La persona mayor es la dueña de su información. Ella decide qué comparte, con quién, para qué y hasta cuándo. Ser familiar no da acceso a nada.
+
+## Permisos temporales, por tarea
+
+Es la forma principal de dar acceso en ErHo (ver ErHo ayuda en [Las partes de ErHo](../docs/modulos.md)):
+
+1. La persona mayor pide ayuda para **una tarea concreta** (por ejemplo, sacar un turno).
+2. Elige **a quién** se la pide.
+3. Elige **qué puede ver** esa persona: solo lo necesario para esa tarea.
+4. El permiso tiene **fecha de fin** y **se termina solo** cuando la tarea está hecha o vence el plazo.
+5. Queda **anotado** qué se hizo y quién lo hizo.
+6. Ella puede **cortarlo antes** con un botón, sin dar explicaciones.
+
+No habrá permisos permanentes por defecto. Un permiso más largo (por ejemplo, para que un hijo vea la agenda) también tiene que ser explícito, con fecha de fin y revocable.
+
+## Lista de permisos
+
+ErHo seguridad muestra en un solo lugar quién tiene permiso, para qué y hasta cuándo, con un botón para cortarlo.
 
 ## Requisitos
-- Permisos explícitos, granulares y comprensibles.
-- Separación entre lectura, creación, modificación y administración.
-- Finalidad y vigencia visibles.
-- Consulta sencilla de quién tiene acceso a qué.
-- Revocación y revisión de autorizaciones.
-- Registro de cambios relevantes.
-- Denegación por defecto y mínimo privilegio.
-- Protección contra escalamiento de privilegios.
-- Procedimientos específicos para representación y apoyos a la decisión.
 
-## Entidades conceptuales
-Titular, integrante, rol, recurso, permiso, finalidad, vigencia y evento de auditoría.
+- Permisos explícitos, fáciles de entender y para algo concreto.
+- Separar ver, crear, cambiar y administrar.
+- Finalidad y fecha de fin siempre visibles.
+- Nada permitido por defecto; lo mínimo necesario.
+- Revocar en cualquier momento.
+- Registro de los cambios importantes, sin guardar contenido privado de más.
+- Protección contra que alguien se dé más permisos de los que tiene.
 
 ## Reglas técnicas futuras
-Toda operación protegida deberá autorizarse en el servidor. La interfaz no constituye un control de seguridad. Los permisos se revalidarán ante cambios de rol o membresía. Los registros de auditoría minimizarán datos personales y no expondrán contenido sensible innecesario.
 
-## Privacidad por diseño
-Antes de implementar se documentarán categorías de datos, finalidades, base jurídica, responsables y encargados, conservación, derechos, transferencias internacionales, medidas técnicas y organizativas, gestión de incidentes y evaluación de impacto cuando corresponda.
+Todo permiso se comprueba en el servidor; la pantalla no es una protección. Los permisos se vuelven a comprobar cuando cambian o vencen.
 
-## Análisis por país
-Argentina y España requieren análisis normativo diferenciado. En España deberá revisarse el RGPD y normativa nacional aplicable; en Argentina, la Ley 25.326 y sus normas complementarias vigentes. Este documento no constituye asesoramiento jurídico ni acredita cumplimiento.
+## Ley de cada país
 
-## Casos que requieren decisión específica
-Representación legal, apoyos para la toma de decisiones, capacidad cambiante, conflictos familiares, revocación, exportaciones y copias, acceso excepcional, fallecimiento y ejercicio de derechos. No se resolverán mediante excepciones técnicas improvisadas.
+España (RGPD y normas nacionales) y Argentina (Ley 25.326 y normas complementarias) se analizan por separado. Este documento no es asesoramiento legal.
+
+## Casos que necesitan una decisión aparte
+
+Representación legal, apoyos para decidir, capacidad que cambia, conflictos familiares, acceso de emergencia, fallecimiento y ejercicio de derechos. No se resolverán con excepciones técnicas improvisadas.

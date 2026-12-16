@@ -1,3 +1,5 @@
+> **CONGELADO.** MiroFish no se instala, ejecuta ni integra ([DEC-0007](../../docs/decisiones/DEC-0007-mirofish-laboratorio-sintetico.md)). Este documento se conserva como antecedente.
+
 # Auditoría técnica preliminar de MiroFish para ErHo
 
 **Fecha de revisión:** 2026-12-14  

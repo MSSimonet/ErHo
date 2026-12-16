@@ -1,5 +1,7 @@
 # Privacidad, cumplimiento y consentimiento — ErHo
 
+> **Nota (2026-12-16):** este documento se escribió para el enfoque anterior, centrado en la familia ([DEC-0010](../docs/decisiones/DEC-0010-enfoque-persona-mayor-independiente.md)). Las reglas legales y de consentimiento siguen vigentes. Las partes que hablan de entrevistar a familiares deben adaptarse a entrevistas con personas mayores independientes antes de usarse.
+
 **Estado:** documento preliminar, NO APROBADO PARA USO EN CAMPO. No constituye dictamen jurídico ni acredita cumplimiento. La revisión profesional local y la autorización independiente para cada país siguen siendo obligatorias.
 
 Este documento reúne el análisis de tratamiento, la matriz Argentina–España y el material informativo/consentimiento. No iniciar invitaciones, reclutamiento ni entrevistas hasta cerrar las puertas G0–G7 de la matriz y registrar la decisión correspondiente.
@@ -532,12 +534,12 @@ Hasta resolver estos puntos no es posible emitir una conclusión jurídica defin
 
 ## 12. Relación con otros documentos
 
-- `research/protocolo-validacion-integral.md`
-- `research/informacion-y-consentimiento-participantes.md`
-- `research/consentimiento-y-datos.md`
-- `research/registro-operativo.md`
-- `research/guion-familiares.md`
-- `research/guion-personas-mayores.md`
+- `archivo/enfoque-familiar-2026-12-15/sustituidos/protocolo-validacion-integral.md`
+- `archivo/enfoque-familiar-2026-12-15/sustituidos/informacion-y-consentimiento-participantes.md`
+- `archivo/enfoque-familiar-2026-12-15/sustituidos/consentimiento-y-datos.md`
+- `archivo/enfoque-familiar-2026-12-15/registro-operativo.md`
+- `archivo/enfoque-familiar-2026-12-15/sustituidos/guion-familiares.md`
+- `archivo/enfoque-familiar-2026-12-15/sustituidos/guion-personas-mayores.md`
 - `docs/decisiones/DEC-0006-trabajo-de-campo-y-datos.md`
 
 ## 13. Historial de revisión

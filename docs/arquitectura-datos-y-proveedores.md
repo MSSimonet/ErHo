@@ -202,9 +202,9 @@ El servicio no puede almacenar datos reales de participantes hasta que se cumpla
 
 ## 13. Relación con otros documentos
 
-- `research/matriz-cumplimiento-argentina-espana.md`
-- `research/consentimiento-y-datos.md`
-- `research/registro-operativo.md`
+- `archivo/enfoque-familiar-2026-12-15/sustituidos/matriz-cumplimiento-argentina-espana.md`
+- `archivo/enfoque-familiar-2026-12-15/sustituidos/consentimiento-y-datos.md`
+- `archivo/enfoque-familiar-2026-12-15/registro-operativo.md`
 - `product/permisos-y-privacidad.md`
 - `docs/decisiones/DEC-0006-trabajo-de-campo-y-datos.md`
 

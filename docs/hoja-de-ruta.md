@@ -1,80 +1,63 @@
 # Hoja de ruta
 
-La hoja de ruta expresa resultados y dependencias, no fechas ficticias. Cada etapa se cierra con evidencia revisable. La prioridad es reducir incertidumbre sobre el problema y el modelo de adopción; no producir más documentación ni adelantar tecnología.
+**Actualizado:** 2026-12-16, con el nuevo enfoque ([DEC-0010](decisiones/DEC-0010-enfoque-persona-mayor-independiente.md)).
 
-## 0. Fundamentos y control
+La hoja de ruta muestra pasos y lo que se necesita para avanzar, no fechas. Un paso se cierra cuando hay algo que lo demuestre.
 
-- [x] Nombre oficial: ErHo.
-- [x] Mercados iniciales de investigación: Argentina y España, analizados por separado.
-- [x] Principios de autonomía, consentimiento, privacidad y calidad.
-- [x] Decisión de validar antes de construir un MVP.
-- [x] Consolidación de metodología y privacidad en dos documentos maestros.
-- [ ] Confirmar titularidad, licencia y política de publicación del repositorio.
+## 0. Base (hecho)
 
-**Salida:** visión, principios, gobernanza y documentos operativos únicos.
+- [x] Nombre: ErHo.
+- [x] Mercados: España y Argentina, por separado.
+- [x] Principios: autonomía, consentimiento, privacidad, no vigilancia y no sustitución.
+- [x] Validar antes de construir.
+- [x] Estudio de mercado con fuentes públicas ([informe](../research/estudio-de-mercado-2026-12.md)).
+- [x] Nuevo enfoque: la persona mayor independiente es la usuaria ([DEC-0010](decisiones/DEC-0010-enfoque-persona-mayor-independiente.md)).
+- [x] Partes elegidas: ErHo ayuda, agenda, trámites y seguridad ([Las partes de ErHo](modulos.md)).
+- [ ] Confirmar titularidad, licencia y si el repositorio es público.
 
-## 1. Definir la hipótesis comercial
+## 1. Terminar de definir las partes
 
-Documento de contraste: [Alternativas competitivas e hipótesis prioritaria](../research/alternativas-competitivas.md).
+- [ ] Marcelo define el módulo extra.
+- [ ] Decidir si ErHo salud y ErHo servicios tienen una idea o se quitan.
+- [ ] Elegir **una** parte para empezar. Propuesta: ErHo ayuda, porque es la base de todas.
 
-La hipótesis prioritaria a refutar es si la persona mayor necesita y puede controlar directamente, de forma comprensible y revocable, qué información comparte y con quién. No se considera diferenciación demostrada: competidores ya ofrecen coordinación, roles y algunos controles de acceso.
+## 2. Mirar qué hay sin hablar con personas
 
-Resolver, sin asumir que familiares y personas mayores tienen intereses coincidentes:
+- [ ] Probar con cuentas de prueba las apps parecidas (control remoto, Anida, Mi ANSES) para confirmar que no hacen lo mismo.
+- [ ] Hacer una página simple que explique la parte elegida y pida un correo, para medir interés real. Necesita aviso de privacidad (ver [DEC-0006](decisiones/DEC-0006-trabajo-de-campo-y-datos.md)).
+- [ ] Buscar quién podría pagar: ayuntamientos, bancos, obras sociales, asociaciones de jubilados.
 
-- situación concreta que ErHo resolvería mejor que WhatsApp, llamadas y organización informal;
-- usuario principal y beneficiario;
-- quién impulsa la adopción, quién administra y quién paga;
-- alternativa actual y coste de no cambiar;
-- motivo suficiente para probar y, eventualmente, pagar.
+## 3. Preparar las entrevistas
 
-**Salida:** una hipótesis de producto y segmento, escrita de forma falsable, con sus principales riesgos. No diseñar funcionalidades detalladas todavía.
+Reglas: [Privacidad y consentimiento](../research/privacidad-y-consentimiento.md) y [DEC-0006](decisiones/DEC-0006-trabajo-de-campo-y-datos.md).
 
-## 2. Habilitar investigación
+- [ ] Escribir un guion nuevo para personas mayores independientes (el anterior era para familias y está [archivado](../archivo/README.md)).
+- [ ] Definir quién es responsable, qué datos se guardan y cómo se borran, en cada país.
+- [ ] Revisión legal en cada país.
+- [ ] Autorizar por escrito el inicio de las entrevistas.
 
-Documento rector: [Investigación](../research/investigacion.md). Salvaguardas y aprobación: [Privacidad y consentimiento](../research/privacidad-y-consentimiento.md) y [DEC-0006](decisiones/DEC-0006-trabajo-de-campo-y-datos.md).
+**Bloqueo vigente:** no contactar ni entrevistar a nadie en España ni en Argentina hasta cumplir este paso.
 
-- [ ] Identificar responsable y roles.
-- [ ] Definir finalidad, datos mínimos, base jurídica y canales de derechos/retiro por país.
-- [ ] Seleccionar y revisar proveedores, ubicaciones, accesos y conservación.
-- [ ] Completar revisión profesional local y evaluación ética/institucional cuando corresponda.
-- [ ] Aprobar por escrito instrumentos y modalidad para cada país.
-- [ ] Autorizar expresamente reclutamiento y entrevistas.
+## 4. Hablar con personas mayores
 
-**Bloqueo vigente:** no iniciar contacto, reclutamiento ni entrevistas en Argentina ni España.
-
-## 3. Ejecutar piloto metodológico
-
-Solo después de habilitar la etapa 2. Propuesta inicial: cuatro entrevistas en Argentina (dos familiares y dos personas mayores), separadas de la muestra principal. El piloto evalúa comprensión, neutralidad, accesibilidad y duración; no valida demanda ni permite generalizar.
-
-**Salida:** instrumento revisado o decisión de no continuar.
-
-## 4. Validar problema y modelo de adopción
-
-Si el piloto no revela fallas graves, continuar con una primera tanda acotada en Argentina. Ampliar únicamente si quedan preguntas críticas sin resolver. Contrastar España después, con análisis separado y revisión de condiciones locales.
-
-La distribución exploratoria de 40 entrevistas (20 por país: 15 familiares y 5 personas mayores) es una referencia de planificación, no una cuota obligatoria ni una muestra representativa.
-
-**Salida:** evidencia favorable y contraria por hipótesis, país y perfil; definición del problema, segmento, alternativas, adopción y señales económicas.
+- [ ] Unas pocas entrevistas de prueba para ajustar el guion.
+- [ ] Luego, entrevistas en cada país para comprobar las [hipótesis](../research/hipotesis.md).
+- [ ] Hablar también con quienes ayudan (hijos, vecinos), por separado, para P4.
 
 ## 5. Decidir si construir
 
-- [ ] Problema relevante demostrado con episodios y consecuencias.
-- [ ] Persona mayor y familiares expresan condiciones de uso compatibles con autonomía.
-- [ ] Usuario, impulsor, comprador y pagador identificados.
-- [ ] Alternativas actuales y razón de cambio comprendidas.
-- [ ] Alcance mínimo y riesgos prioritarios definidos.
-- [ ] Viabilidad legal, operativa y económica preliminar revisada.
+- [ ] La persona mayor confirma que el problema existe y le importa.
+- [ ] Entiende y quiere los permisos temporales.
+- [ ] Quienes ayudan aceptan los límites.
+- [ ] Hay alguien que pagaría.
+- [ ] Riesgos y leyes de cada país revisados.
 
-**Salida:** decisión explícita de construir un MVP, reformular ErHo o detener el proyecto.
+**Salida:** construir una primera versión de una parte, cambiar la idea o parar.
 
 ## Fuera de foco por ahora
 
-- MiroFish: congelado; no instalar, ejecutar, auditar de nuevo ni integrar.
-- Arquitectura detallada, elección de stack y proveedores de producción.
-- Planes comerciales Free/Premium, precios y funcionalidades avanzadas.
-- Desarrollo del MVP antes de la decisión de etapa 5.
-- Nuevos documentos que repitan material ya incluido en los dos documentos maestros.
-
-## Criterio de avance
-
-Una tarea entra en curso solo si reduce una incertidumbre crítica, satisface una dependencia real o produce evidencia necesaria para la siguiente decisión.
+- MiroFish: congelado. No instalar, ejecutar ni integrar.
+- Elegir tecnología, proveedores o arquitectura detallada.
+- Precios y planes.
+- Programar antes del paso 5.
+- La coordinación familiar del enfoque anterior.
