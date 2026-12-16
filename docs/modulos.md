@@ -17,6 +17,8 @@ Todas las partes siguen la misma regla: la persona mayor decide a quién invita,
 
 **Qué hay parecido:** programas para manejar el teléfono a distancia (dan acceso a todo y no se terminan solos) y voluntarios de ayuntamientos (presencial, con desconocidos). No encontramos una app igual.
 
+**Diseño:** [cómo funcionaría, paso a paso](modulos/erho-ayuda.md). Idea en desarrollo, sin validar con personas.
+
 ## ErHo agenda: turnos, compromisos y tiempo para los nietos
 
 **Qué hace:** un solo lugar para sus turnos y compromisos.
